@@ -77,8 +77,8 @@
   "telemetry": { "diagnostics": false, "metrics": false },
   "theme": {
     "dark": "Catppuccin Mocha - No Italics",
-    "light": "Catppuccin Latte",
-    "mode": "system",
+    "light": "Catppuccin Latte - No Italics",
+    "mode": "dark",
   },
   "ui_font_family": "Wix Madefor Display",
   "vim": {
