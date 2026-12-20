@@ -1,6 +1,0 @@
-[general]
-fullscreen = true
-early-exit = true
-initial-tool = "crop"
-copy-command = "wl-copy"
-output-filename = "~/Pictures/Screenshots/%Y-%m-%d_%H-%M-%S.png"
