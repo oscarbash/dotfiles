@@ -1,0 +1,4 @@
+{{- $machine := promptChoiceOnce . "machine" "Which machine is this" (list "personal" "work") -}}
+
+[data]
+machine = {{ $machine | quote }}
