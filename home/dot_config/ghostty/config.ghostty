@@ -1,4 +1,4 @@
-theme = "wal"
+theme = "Catppuccin Mocha"
 
 config-file = "fonts.ghostty"
 config-file = "keybindings.ghostty"
