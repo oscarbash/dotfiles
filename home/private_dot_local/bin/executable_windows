@@ -1,3 +1,0 @@
-#!/usr/bin/env sh
-
-systemctl reboot --boot-loader-entry=auto-windows

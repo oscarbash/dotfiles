@@ -6,8 +6,6 @@ cargo cache --autoclean
 
 flatpak uninstall --unused
 
-trash-empty -f
+nix-collect-garbage --delete-old
 
-# shellcheck disable=SC3044
-shopt -s dotglob
-rm --recursive --force --verbose "$HOME"/Downloads/*
+trash-empty -f
