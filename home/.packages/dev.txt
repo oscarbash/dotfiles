@@ -1,0 +1,49 @@
+# Rust (rust-analyzer comes from rustup)
+rustup
+evcxr_repl
+
+# Python
+uv
+pyenv
+ruff
+ty
+
+# JavaScript
+npm
+pnpm
+deno
+
+# Lua
+lua
+stylua
+
+# C and C++
+clang
+
+# Shell
+bash-language-server
+shellcheck
+shfmt
+
+# SQL
+pgformatter # for format-postgres
+
+# Other formats
+kdlfmt
+vscode-json-languageserver
+tombi
+
+# Typst and LaTeX
+typst
+otf-libertinus # default Typst font
+typstyle
+tectonic
+texlab
+
+# Containers
+docker
+docker-compose
+docker-buildx
+
+# Benchmarks
+hyperfine

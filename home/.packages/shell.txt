@@ -1,0 +1,67 @@
+# Fish
+fish
+fisher
+starship
+pkgfile # "command not found" hints
+python # completions from man pages
+
+# Editors
+helix
+vim
+
+# Search
+fd
+ripgrep
+fzf
+zoxide
+
+# Yazi and previews
+yazi
+ffmpeg
+7zip
+jq
+poppler
+poppler-data
+resvg
+chafa
+imagemagick
+
+# Image formats for imagemagick (some are in desktop.txt)
+ghostscript
+jbigkit
+libjpeg-turbo
+librsvg
+libtiff
+libultrahdr
+libwebp
+libwmf
+libzip
+ocl-icd
+djvulibre
+pango
+
+# Tools
+zellij # for TTY
+bat
+eza
+dust
+tealdeer
+btop
+fastfetch
+socat
+android-tools
+yt-dlp
+trash-cli
+zip
+
+# Git and SSH
+git
+openssh
+git-delta
+git-lfs
+lazygit
+github-cli
+
+# Man pages
+man-db
+less

@@ -1,0 +1,23 @@
+# Dux
+dux-greeter-bin
+dux-icons
+dux-calendar-bin
+
+# Desktop
+xdg-desktop-portal-termfilechooser # yazi as the file picker
+piper-tts-bin # voices are in .chezmoiexternal.toml.tmpl
+
+# Fonts
+ttf-google-sans-flex-variable
+ttf-google-sans # Cyrillic fallback for Google Sans Flex
+ttf-apple-emoji
+
+# Dev
+prettierd
+sqruff-bin
+tex-fmt-bin
+nixfmt-bin
+marp-cli-bin
+
+# System
+downgrade

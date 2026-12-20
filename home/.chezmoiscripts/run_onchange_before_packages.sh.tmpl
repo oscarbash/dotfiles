@@ -1,0 +1,19 @@
+#!/usr/bin/env sh
+
+# Installs the packages from .packages/ and runs again when a list changes.
+# It never removes anything: after deleting a line, uninstall the package by hand.
+
+set -eu
+
+packages=$(sed 's/#.*//' <<'LISTS'
+{{ include ".packages/desktop.txt" }}
+{{ include ".packages/shell.txt" }}
+{{ include ".packages/dev.txt" }}
+{{ include ".packages/system.txt" }}
+{{ include ".packages/aur.txt" }}
+LISTS
+)
+
+# One package per word.
+# shellcheck disable=SC2086
+paru --sync --needed $packages

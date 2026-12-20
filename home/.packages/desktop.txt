@@ -1,0 +1,57 @@
+# Dux and niri
+dux-shell
+niri
+xwayland-satellite # X11 apps
+gnome-keyring
+matugen # Dux colors
+qt6ct # Dux theme in Qt apps
+qt6-multimedia # Dux sound effects
+i2c-tools # external monitor brightness
+wtype # Dux clipboard paste
+cups-pk-helper # Dux printer settings
+
+# Portals
+xdg-desktop-portal-gnome # screen sharing
+xdg-desktop-portal-gtk
+
+# Clipboard and file types
+wl-clipboard
+xdg-utils
+perl-file-mimeinfo # better file types for xdg-open
+mailcap # file types for wl-paste
+
+# Terminal
+kitty
+ttf-jetbrains-mono-nerd
+
+# Theming
+adw-gtk-theme # Dux theme in GTK 3 apps
+
+# Apps
+zed
+yaak # API client
+mpv
+firefox
+hunspell-en_us # spell check
+hunspell-ru
+libnotify
+kdeconnect
+scrcpy # phone screen mirroring
+speech-dispatcher
+
+# Misc
+flatpak
+xdg-user-dirs # ~/Documents/, ~/Downloads/, ...
+
+# Image formats for Qt apps, recommended by `dms doctor`
+qt6-imageformats
+kimageformats # needs the libraries below
+imath
+jxrlib
+karchive
+libavif
+libheif
+libjxl
+libraw
+openjpeg2
+openexr
