@@ -6,6 +6,8 @@ cargo cache --autoclean
 
 flatpak uninstall --unused
 
-nix-collect-garbage --delete-old
+if command -v nix-collect-garbage >/dev/null; then
+    nix-collect-garbage --delete-old
+fi
 
 trash-empty -f
