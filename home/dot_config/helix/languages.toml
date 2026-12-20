@@ -64,7 +64,7 @@ formatter = { command = "deno", args = ["fmt", "--ext", "md", "-"] }
 [[language]]
 name = "nix"
 auto-format = true
-formatter = { command = "alejandra" }
+formatter = { command = "nixfmt", args = ["-"] }
 
 [[language]]
 name = "protobuf"
@@ -74,8 +74,7 @@ formatter = { command = "clang-format", args = ["--assume-filename=.proto"] }
 [[language]]
 name = "python"
 auto-format = true
-language-servers = ["pyright"]
-formatter = { command = "ruff", args = ["format", "-"] }
+language-servers = ["ty", "ruff"]
 
 [[language]]
 name = "scss"
@@ -88,6 +87,7 @@ auto-format = true
 [[language]]
 name = "sql"
 auto-format = true
+language-servers = ["sqruff"]
 formatter = { command = "format-postgres" }
 
 [[language]]
@@ -117,3 +117,7 @@ formatter = { command = "prettierd", args = [".yaml"] }
 
 [language-server.gopls.config]
 "formatting.gofumpt" = true
+
+[language-server.sqruff]
+command = "sqruff"
+args = ["lsp"]
