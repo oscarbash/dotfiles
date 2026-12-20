@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+
+# greetd hash: {{ include ".system/etc/pam.d/greetd" | sha256sum }}
+
+set -eu
+sudo install -D --mode=644 {{ joinPath .chezmoi.sourceDir ".system/etc/pam.d/greetd" | quote }} /etc/pam.d/greetd
