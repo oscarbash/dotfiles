@@ -1,50 +1,43 @@
 {
-  "cli_default_open_behavior": "new_window",
-  "outline_panel": {
-    "dock": "left",
-  },
-  "collaboration_panel": {
-    "dock": "left",
-  },
-  "cursor_animation": { "enabled": true },
-  "agent": {
-    "dock": "right",
-    "favorite_models": [],
-    "model_parameters": [],
-  },
-  "git_panel": {
-    "dock": "left",
-  },
+  "agent": { "dock": "right", "favorite_models": [], "model_parameters": [] },
   "agent_servers": {
     "claude-acp": {
       "default_config_options": {
+        "effort": "default",
         "mode": "auto",
         "model": "default",
-        "effort": "default"
       },
-      "type": "registry"
+      "type": "registry",
     },
+  },
+  "auto_install_extensions": {
+    "catppuccin": true,
+    "material-icon-theme": true,
   },
   "base_keymap": "VSCode",
   "buffer_font_family": "JetBrainsMono Nerd Font Mono",
-  "buffer_font_features": { "calt": true, "zero": true, "cv14": true },
+  "buffer_font_features": { "calt": true, "cv14": true, "zero": true },
   "buffer_font_size": 17.0,
+  "cli_default_open_behavior": "new_window",
+  "collaboration_panel": { "dock": "left" },
   "colorize_brackets": true,
   "current_line_highlight": "none",
+  "cursor_animation": { "enabled": true },
   "cursor_blink": false,
   "format_on_save": "on",
   "git": { "inline_blame": { "enabled": false } },
+  "git_panel": { "dock": "left" },
   "icon_theme": "Material Icon Theme",
   "languages": {
     "BibTeX": {
       "formatter": {
-        "external": { "command": "tex-fmt", "arguments": ["--stdin"] },
+        "external": { "arguments": ["--stdin"], "command": "tex-fmt" },
       },
     },
     "Haskell": { "tab_size": 2 },
     "LaTeX": {
       "formatter": {
-        "external": { "command": "tex-fmt", "arguments": ["--stdin"] },
+        "external": { "arguments": ["--stdin"], "command": "tex-fmt" },
       },
     },
     "Racket": {
@@ -65,13 +58,12 @@
       },
     },
     "gopls": { "initialization_options": { "formatting.gofumpt": true } },
-    "rust-analyzer": {
-      // "initialization_options": { "rustfmt": { "extraArgs": ["+nightly"] } },
-    },
     "texlab": { "settings": { "texlab": { "build": { "onSave": false } } } },
   },
+  "outline_panel": { "dock": "left" },
   "project_panel": { "auto_fold_dirs": false, "dock": "left" },
   "show_edit_predictions": false,
+  "soft_wrap": "none",
   "tab_bar": { "show_nav_history_buttons": false },
   "telemetry": { "diagnostics": false, "metrics": false },
   "theme": {
@@ -79,13 +71,12 @@
     "light": "Catppuccin Latte - No Italics",
     "mode": "dark",
   },
-  "ui_font_family": "Wix Madefor Display",
+  "ui_font_family": "Google Sans Flex",
   "vim": {
     "toggle_relative_line_numbers": true,
     "use_system_clipboard": "on_yank",
   },
   "vim_mode": false,
   "helix_mode": true,
-  "which_key": { "enabled": true, "delay_ms": 0 },
-  "soft_wrap": "none",
+  "which_key": { "delay_ms": 0, "enabled": true },
 }
