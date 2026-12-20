@@ -1,0 +1,5 @@
+theme = "wal"
+
+config-file = "fonts.ghostty"
+config-file = "keybindings.ghostty"
+config-file = "window.ghostty"
