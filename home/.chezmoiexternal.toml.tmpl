@@ -1,0 +1,34 @@
+[".config/mpv/scripts/blur-edges.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/occivink/mpv-scripts/01f3e99558915bb715b614d7f4b052230360eb21/scripts/blur-edges.lua"
+
+[".config/mpv/scripts/thumbfast.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/po5/thumbfast/330d25ff55c749046051370a2afe5cd045e8f9fe/thumbfast.lua"
+
+[".config/mpv/fonts/modernz-icons.ttf"]
+type = "file"
+url = "https://raw.githubusercontent.com/Samillion/ModernZ/v0.3.3/modernz-icons.ttf"
+
+[".config/mpv/scripts/modernz.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/Samillion/ModernZ/v0.3.3/modernz.lua"
+
+# Piper voices for speech-dispatcher, from the v1.0.0 tag of rhasspy/piper-voices.
+# Later revisions need a newer Piper than piper-tts-bin.
+{{- $piperVoices := "https://huggingface.co/rhasspy/piper-voices/resolve/375a0fe641dea077c2a47b4e9a056d6da521eed3" }}
+{{- range $voice := list
+  "en/en_US/hfc_female/medium/en_US-hfc_female-medium"
+  "en/en_US/hfc_male/medium/en_US-hfc_male-medium"
+  "fr/fr_FR/siwis/medium/fr_FR-siwis-medium"
+  "fr/fr_FR/tom/medium/fr_FR-tom-medium"
+  "ru/ru_RU/irina/medium/ru_RU-irina-medium"
+  "ru/ru_RU/ruslan/medium/ru_RU-ruslan-medium"
+}}
+{{- range $ext := list ".onnx" ".onnx.json" }}
+
+[".local/share/piper-voices/{{ $voice }}{{ $ext }}"]
+type = "file"
+url = "{{ $piperVoices }}/{{ $voice }}{{ $ext }}"
+{{- end }}
+{{- end }}
