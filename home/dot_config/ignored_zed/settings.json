@@ -16,14 +16,13 @@
     "dock": "left",
   },
   "agent_servers": {
-    "opencode": {
-      "default_mode": "build",
-      "favorite_models": [
-        "opencode/minimax-m2.1-free",
-        "opencode/minimax-m2.5-free",
-        "opencode/mimo-v2-pro-free/high",
-      ],
-      "type": "registry",
+    "claude-acp": {
+      "default_config_options": {
+        "mode": "auto",
+        "model": "default",
+        "effort": "default"
+      },
+      "type": "registry"
     },
   },
   "base_keymap": "VSCode",
