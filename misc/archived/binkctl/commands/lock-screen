@@ -1,7 +1,0 @@
-#!/usr/bin/env bash
-
-# pkexec $(which brillo) -O
-# pkexec $(which brillo) -S 0
-swaylock --color 000000 --font "Wix Madefor Text" &
-systemctl suspend
-# pkexec $(which brillo) -I

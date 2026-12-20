@@ -1,3 +1,0 @@
-plugins = [
-  # { git = "VortexCoyote/hyprfocus", name = "hyprfocus" }
-]
