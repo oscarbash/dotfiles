@@ -1,11 +1,8 @@
 theme = "catppuccin_mocha"
 
 [editor]
-middle-click-paste = true
 line-number = "relative"
-# auto-save = true
 idle-timeout = 0
-# completion-replace = true
 bufferline = "always"
 color-modes = true
 
@@ -15,9 +12,6 @@ right = ["file-encoding", "spacer", "position-percentage", "spacer", "position"]
 mode.normal = "NORMAL"
 mode.insert = "INSERT"
 mode.select = "SELECT"
-
-# [editor.lsp]
-# display-inlay-hints = true
 
 [editor.cursor-shape]
 insert = "bar"
