@@ -1,15 +1,17 @@
-set -U fish_greeting
-set -gx DOTFILES_DIR $HOME/.local/share/chezmoi
-set -gx PATH $PATH $DOTFILES_DIR/bin $HOME/.local/bin $HOME/.cargo/bin
+set -g fish_greeting
+fish_add_path --path --append ~/.local/bin ~/.cargo/bin
 set -gx EDITOR hx
 set -gx LESS '--raw-control-chars --use-color -Dd+r$Du+b$'
 set -gx MANROFFOPT '-P -c'
 set -gx SUDO_PROMPT "$(tput setab 1 setaf 7 bold)""[sudo]""$(tput sgr0) $(tput setaf 6)password for$(tput sgr0) $(tput setaf 5)%p$(tput sgr0): "
 
-~/.config/tmux/bin/clear-unattached-sessions
-
 if status is-interactive
-    # TODO: Check Wallust Presence.
+    if not set -q WAYLAND_DISPLAY
+        ~/.config/tmux/bin/clear-unattached-sessions
+    end
+
+    fish_config theme choose catppuccin-mocha
+    set -g fish_key_bindings fish_vi_key_bindings
 
     function fish_user_key_bindings
         fish_default_key_bindings --mode insert
@@ -17,44 +19,11 @@ if status is-interactive
         bind -M insert \cn down-or-search
     end
 
-    # cat ~/.cache/wallust/sequences & sh ~/.cache/wal/tty.sh
-    # if set -q DISPLAY
-    #     # fortune -s
-    #     # echo
-    #     # fastfetch
-    # else if [ -z $TMUX ]
-    #     ~/.config/tmux/bin/initialization
-    #     clear
-    # else if [ $TERM != xterm-256color ]
-    #     fortune -s
-    #     echo
-    #     fastfetch
-    # end
-
     set fish_cursor_default block blink
     set fish_cursor_insert line blink
     set fish_cursor_replace_one underscore blink
     set fish_cursor_replace underscore blink
     set fish_cursor_visual block
-
-    # function fish_prompt
-    #     echo
-    #     echo \
-    #         (set_color blue)(prompt_pwd) \
-    #         (set_color normal)took (set_color yellow)(echo $CMD_DURATION)ms
-    #     set_color green
-    #     echo '$ '
-    #     # printf '\n%s%s %s%s%s\n$ ' \
-    #     #     (set_color $fish_color_cwd) (prompt_pwd) (set_color normal)
-    # end
-
-    # function edit
-    #     if set -q DISPLAY
-    #         neovide -- $argv
-    #     else
-    #         hx $argv
-    #     end
-    # end
 
     function yy
         set tmp (mktemp -t "yazi-cwd.XXXXXX")
