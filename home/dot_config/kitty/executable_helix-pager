@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+
+# Opens stdin in Helix at the last line.
+# Uses a temp file because Helix won't let you `:q` piped text without saving it.
+
+file=$(mktemp --suffix=.txt)
+trap 'rm -f "$file"' EXIT
+
+cat >"$file"
+hx +"$(wc -l <"$file")" "$file"
