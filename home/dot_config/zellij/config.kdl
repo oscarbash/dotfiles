@@ -1,1 +1,4 @@
 keybinds preset="unlock-first" unlock="`"
+theme "catppuccin-mocha"
+simplified_ui true
+on_force_close "quit"
