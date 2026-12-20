@@ -6,10 +6,6 @@ set -gx MANROFFOPT '-P -c'
 set -gx SUDO_PROMPT "$(tput setab 1 setaf 7 bold)""[sudo]""$(tput sgr0) $(tput setaf 6)password for$(tput sgr0) $(tput setaf 5)%p$(tput sgr0): "
 
 if status is-interactive
-    if not set -q WAYLAND_DISPLAY
-        ~/.config/tmux/bin/clear-unattached-sessions
-    end
-
     fish_config theme choose catppuccin-mocha
     set -g fish_key_bindings fish_vi_key_bindings
 
