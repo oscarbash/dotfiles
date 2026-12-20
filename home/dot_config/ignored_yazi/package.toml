@@ -1,5 +1,9 @@
-[plugin]
-deps = [{ use = "yazi-rs/plugins:max-preview", rev = "79669d7" }]
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "67cefda"
+hash = "5b2fbef7d1513ce38ff72623a071a5e"
 
-[flavor]
-deps = []
+[[flavor.deps]]
+use = "yazi-rs/flavors:catppuccin-mocha"
+rev = "4c8d706"
+hash = "57d33c9c6107017bf8afc8df186356c5"
