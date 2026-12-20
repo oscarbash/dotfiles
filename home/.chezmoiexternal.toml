@@ -1,0 +1,11 @@
+[".config/mpv/scripts/blur-edges.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/occivink/mpv-scripts/01f3e99558915bb715b614d7f4b052230360eb21/scripts/blur-edges.lua"
+
+[".config/mpv/scripts/thumbfast.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/po5/thumbfast/330d25ff55c749046051370a2afe5cd045e8f9fe/thumbfast.lua"
+
+[".config/mpv/scripts/youtube-ui.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/eatsu/mpv-osc-youtube-ui/4e01f4b6e4cda7d763d41e76c777252e8616b17d/youtube-ui.lua"
