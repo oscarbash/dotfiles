@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+
+# default.conf hash: {{ include ".system/etc/keyd/default.conf" | sha256sum }}
+
+set -eu
+sudo install -D --mode=644 {{ joinPath .chezmoi.sourceDir ".system/etc/keyd/default.conf" | quote }} /etc/keyd/default.conf
+sudo keyd reload
