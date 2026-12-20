@@ -6,6 +6,10 @@ set -gx MANROFFOPT '-P -c'
 set -gx SUDO_PROMPT "$(tput setab 1 setaf 7 bold)""[sudo]""$(tput sgr0) $(tput setaf 6)password for$(tput sgr0) $(tput setaf 5)%p$(tput sgr0): "
 
 if status is-interactive
+    if test "$TERM" = linux; and not set -q ZELLIJ
+        zellij attach --create (path basename (tty))
+    end
+
     fish_config theme choose catppuccin-mocha
     set -g fish_key_bindings fish_vi_key_bindings
 
