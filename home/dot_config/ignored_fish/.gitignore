@@ -1,6 +1,6 @@
-# Installed by `fisher update` from fish_plugins.
 /completions/*
 !/completions/pnpm.fish
 /conf.d/
 /functions/
 /themes/
+/fish_variables
