@@ -1,0 +1,16 @@
+#!/usr/bin/env sh
+
+# Runs after the packages script (scripts run in name order) and before
+# the `after` scripts, some of which need these services, e.g. `keyd reload`.
+# It never disables anything: after deleting a line, disable the service by hand.
+
+set -eu
+
+services=$(sed 's/#.*//' <<'LIST'
+{{ include ".services/system.txt" }}
+LIST
+)
+
+# One service per word.
+# shellcheck disable=SC2086
+sudo systemctl enable --now $services

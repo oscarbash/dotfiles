@@ -1,0 +1,4 @@
+pkgfile-update.timer # keeps the pkgfile database current
+man-db.timer # keeps the man page search database current
+docker.socket # starts Docker on first use
+keyd.service # applies /etc/keyd/default.conf
