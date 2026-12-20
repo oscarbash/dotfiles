@@ -1,8 +1,18 @@
 #!/usr/bin/env sh
 
-# Lets Flatpak apps follow the Dux GTK theme.
-
 set -eu
+
+apps=$(sed 's/#.*//' <<'LIST'
+{{ include ".packages/flatpak.txt" }}
+LIST
+)
+
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+# One app per word.
+# shellcheck disable=SC2086
+flatpak install --user --noninteractive flathub $apps
+
+# Lets Flatpak apps follow the Dux GTK theme.
 flatpak install --user --noninteractive flathub org.gtk.Gtk3theme.adw-gtk3 org.gtk.Gtk3theme.adw-gtk3-dark
 flatpak override --user --filesystem=xdg-config/gtk-3.0:ro --filesystem=xdg-config/gtk-4.0:ro
