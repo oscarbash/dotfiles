@@ -10,6 +10,7 @@
     "context": "VimControl && !menu",
     "bindings": {
       "enter": "workspace::Save",
+      "shift-enter": "workspace::SaveWithoutFormat",
       "h": "vim::WrappingLeft",
       "l": "vim::WrappingRight",
       "left": "vim::WrappingLeft",
