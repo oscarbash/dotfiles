@@ -1,5 +1,5 @@
 [core]
-	pager = delta
+	pager = delta --line-numbers
 [interactive]
 	diffFilter = delta --color-only
 [delta]
