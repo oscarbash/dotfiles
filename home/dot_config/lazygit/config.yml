@@ -33,4 +33,4 @@ gui:
 
 git:
   diffRenderers:
-    - command: delta --{{colorScheme}} --paging=never --line-numbers
+    - command: delta --{{colorScheme}} --paging=never
