@@ -1,3 +1,5 @@
+[include]
+	path = catppuccin.gitconfig
 [core]
 	pager = delta
 [interactive]
@@ -5,7 +7,7 @@
 [delta]
 	line-numbers = true
 	navigate = true
-	syntax-theme = Catppuccin Mocha
+	features = catppuccin-mocha
 [merge]
 	conflictStyle = zdiff3
 [init]
