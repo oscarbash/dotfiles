@@ -37,6 +37,7 @@ tombi
 typst
 otf-libertinus # default Typst font
 typstyle
+tinymist # Typst language server
 tectonic
 texlab
 
