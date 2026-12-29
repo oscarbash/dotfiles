@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+
+set -eu
+
+extensions=$(sed 's/#.*//' <<'LIST'
+{{ include ".packages/gh-extensions.txt" }}
+LIST
+)
+
+# gh installs one extension at a time and skips the installed ones.
+for extension in $extensions; do
+  gh extension install "$extension"
+done
