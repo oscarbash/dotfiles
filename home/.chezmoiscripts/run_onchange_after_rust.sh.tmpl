@@ -1,0 +1,21 @@
+#!/usr/bin/env sh
+
+set -eu
+
+rustup default stable
+rustup component add rust-analyzer
+
+tools=$(sed 's/#.*//' <<'LIST'
+{{ include ".packages/cargo.txt" }}
+LIST
+)
+
+# On a new machine, cargo-binstall has to be built once.
+# After that, it updates itself from the list like the other tools.
+if ! command -v cargo-binstall >/dev/null; then
+  cargo install --locked cargo-binstall
+fi
+
+# One tool per word.
+# shellcheck disable=SC2086
+cargo binstall --no-confirm $tools

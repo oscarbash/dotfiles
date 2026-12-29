@@ -1,0 +1,3 @@
+bacon
+cargo-binstall
+cargo-nextest
