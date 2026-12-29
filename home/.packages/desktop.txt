@@ -24,6 +24,9 @@ mailcap # file types for wl-paste
 kitty
 ttf-jetbrains-mono-nerd
 
+# Fonts
+noto-fonts-cjk # Japanese, Chinese, and Korean
+
 # Theming
 adw-gtk-theme # Dux theme in GTK 3 apps
 
