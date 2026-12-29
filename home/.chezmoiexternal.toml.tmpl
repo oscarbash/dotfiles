@@ -14,9 +14,8 @@ url = "https://raw.githubusercontent.com/Samillion/ModernZ/v0.3.3/modernz-icons.
 type = "file"
 url = "https://raw.githubusercontent.com/Samillion/ModernZ/v0.3.3/modernz.lua"
 
-# Piper voices for speech-dispatcher, from the v1.0.0 tag of rhasspy/piper-voices.
-# Later revisions need a newer Piper than piper-tts-bin.
-{{- $piperVoices := "https://huggingface.co/rhasspy/piper-voices/resolve/375a0fe641dea077c2a47b4e9a056d6da521eed3" }}
+# Piper voices for speech-dispatcher, pinned to the 2026-12-28 commit of rhasspy/piper-voices.
+{{- $piperVoices := "https://huggingface.co/rhasspy/piper-voices/resolve/b35e8d70c72a6e090b48d2886a80bce91d8a9593" }}
 {{- range $voice := list
   "en/en_US/hfc_female/medium/en_US-hfc_female-medium"
   "en/en_US/hfc_male/medium/en_US-hfc_male-medium"
