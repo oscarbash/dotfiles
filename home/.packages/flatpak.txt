@@ -1,3 +1,2 @@
-org.chromium.Chromium
 de.haeckerfelix.Fragments # torrents
 com.obsproject.Studio
