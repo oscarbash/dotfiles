@@ -5,7 +5,7 @@ dux-calendar-bin
 
 # Desktop
 xdg-desktop-portal-termfilechooser # yazi as the file picker
-piper-tts-bin # voices are in .chezmoiexternal.toml.tmpl
+piper-tts # voices are in .chezmoiexternal.toml.tmpl
 
 # Fonts
 ttf-google-sans-flex-variable
